@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LILYPAD DUEL — Crane vs Toad</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #101a33;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Verdana, sans-serif;
+  }
+  #game {
+    display: block;
+    width: 1280px;
+    height: 720px;
+    background: #1b2b4a;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  }
+  #selftest {
+    position: absolute;
+    left: 8px;
+    top: 8px;
+    color: #9fe870;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 10px 14px;
+    font: 14px/1.5 monospace;
+    white-space: pre;
+    z-index: 10;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
